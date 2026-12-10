@@ -99,7 +99,7 @@ class Clock {
   }
 }
 
-class IdGenerator {
+class UniqueIdGenerator {
   private readonly counters = new Map<string, number>();
 
   next(prefix: string): string {
@@ -226,10 +226,10 @@ class CourierRoster {
 class OrderBook {
   private readonly orders = new Map<string, Order>();
   private readonly clock: Clock;
-  private readonly ids: IdGenerator;
+  private readonly ids: UniqueIdGenerator;
   private readonly log: EventLog;
 
-  constructor(clock: Clock, ids: IdGenerator, log: EventLog) {
+  constructor(clock: Clock, ids: UniqueIdGenerator, log: EventLog) {
     this.clock = clock;
     this.ids = ids;
     this.log = log;
@@ -277,17 +277,17 @@ class OrderBook {
 
 // ---- Dispatch ---------------------------------------------------------------
 
-class Dispatcher {
+class OrderDispatcher {
   private readonly trips = new Map<string, Trip>();
   private readonly unassignable = new Set<string>();
   private readonly clock: Clock;
   private readonly city: CityMap;
   private readonly roster: CourierRoster;
   private readonly orders: OrderBook;
-  private readonly ids: IdGenerator;
+  private readonly ids: UniqueIdGenerator;
   private readonly log: EventLog;
 
-  constructor(clock: Clock, city: CityMap, roster: CourierRoster, orders: OrderBook, ids: IdGenerator, log: EventLog) {
+  constructor(clock: Clock, city: CityMap, roster: CourierRoster, orders: OrderBook, ids: UniqueIdGenerator, log: EventLog) {
     this.clock = clock;
     this.city = city;
     this.roster = roster;
@@ -482,19 +482,19 @@ class Reporter {
 
 class DeliveryPlatform {
   readonly clock = new Clock();
-  readonly ids = new IdGenerator();
+  readonly ids = new UniqueIdGenerator();
   readonly log: EventLog;
   readonly city = new CityMap();
   readonly roster: CourierRoster;
   readonly orders: OrderBook;
-  readonly dispatcher: Dispatcher;
+  readonly dispatcher: OrderDispatcher;
   readonly reporter: Reporter;
 
   constructor() {
     this.log = new EventLog(this.clock);
     this.roster = new CourierRoster(this.log);
     this.orders = new OrderBook(this.clock, this.ids, this.log);
-    this.dispatcher = new Dispatcher(this.clock, this.city, this.roster, this.orders, this.ids, this.log);
+    this.dispatcher = new OrderDispatcher(this.clock, this.city, this.roster, this.orders, this.ids, this.log);
     this.reporter = new Reporter(this.clock, this.city, this.roster, this.orders);
   }
 
