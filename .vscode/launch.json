@@ -1,0 +1,65 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug 01-relief-depot",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/01-relief-depot/relief-depot.ts",
+      "runtimeArgs": ["--import", "tsx"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**", "${workspaceFolder}/node_modules/**"]
+    },
+    {
+      "name": "Debug 02-bed-board",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/02-bed-board/bed-board.ts",
+      "runtimeArgs": ["--import", "tsx"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**", "${workspaceFolder}/node_modules/**"]
+    },
+    {
+      "name": "Debug 03-line-maintenance",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/03-line-maintenance/line-maintenance.ts",
+      "runtimeArgs": ["--import", "tsx"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**", "${workspaceFolder}/node_modules/**"]
+    },
+    {
+      "name": "Debug 04-build-orchestrator",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/04-build-orchestrator/build-orchestrator.ts",
+      "runtimeArgs": ["--import", "tsx"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**", "${workspaceFolder}/node_modules/**"]
+    },
+    {
+      "name": "Debug 05-courier-dispatch",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/05-courier-dispatch/courier-dispatch.ts",
+      "runtimeArgs": ["--import", "tsx"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**", "${workspaceFolder}/node_modules/**"]
+    },
+    {
+      "name": "Debug 06-police-dispatch",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/06-police-dispatch/dispatch.ts",
+      "runtimeArgs": ["--import", "tsx"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**", "${workspaceFolder}/node_modules/**"]
+    }
+  ]
+}

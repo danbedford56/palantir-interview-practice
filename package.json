@@ -1,0 +1,21 @@
+{
+  "name": "tyler-practice",
+  "version": "1.0.0",
+  "main": "06-police-dispatch/dispatch.ts",
+  "scripts": {
+    "start:relief-depot": "tsx 01-relief-depot/relief-depot.ts",
+    "start:bed-board": "tsx 02-bed-board/bed-board.ts",
+    "start:line-maintenance": "tsx 03-line-maintenance/line-maintenance.ts",
+    "start:build-orchestrator": "tsx 04-build-orchestrator/build-orchestrator.ts",
+    "start:courier-dispatch": "tsx 05-courier-dispatch/courier-dispatch.ts",
+    "start:police-dispatch": "tsx 06-police-dispatch/dispatch.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "tsx": "^4.23.15"
+  }
+}
