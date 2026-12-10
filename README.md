@@ -1,6 +1,6 @@
 # Debug-and-Extend Practice Pack (5 sets)
 
-Five mock rounds in the format your friend described: one TypeScript file per set, about 500–600 lines (set 1 is longer). Each has **one hidden logic bug** (not a syntax error) with red herrings, then a **small feature** to build while thinking out loud about the user. Everything works offline.
+Five mock rounds, one TypeScript file per set, about 500–600 lines (set 1 is longer). Each has **one hidden logic bug** (not a syntax error) with red herrings, then a **small feature** to build while thinking out loud about the user. Everything works offline.
 
 | Set | Folder | Domain | Lines |
 |---|---|---|---|
