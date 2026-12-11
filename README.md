@@ -12,7 +12,7 @@ Five mock rounds, one TypeScript file per set, about 500–600 lines (set 1 is l
 
 Every set is a different *kind* of bug, so doing one doesn't give the others away.
 
-## Setup (do this BEFORE the flight)
+## Setup
 
 1. Install **Node.js 22.6 or newer**. Node 23.6+ is easiest, since it runs `.ts` files directly. Check with `node --version`.
 2. Run each set once to make sure it works, for example:
